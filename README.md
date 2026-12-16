@@ -8,7 +8,7 @@
 ![DAX](https://img.shields.io/badge/DAX-13%20medidas-542477?style=for-the-badge)
 ![Power Query](https://img.shields.io/badge/Power%20Query-M-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
-<img src="dashboard.png" alt="Dashboard Suprimentos Insights" width="900">
+<img src="Dashboard.png" alt="Dashboard Suprimentos Insights" width="900">
 
 </div>
 
