@@ -112,6 +112,6 @@ CALCULATE (
 
 Power BI Desktop · DAX · Power Query (M) · Excel
 
-## 👤 Autor
+## 👤 Luani Flores
 
-**<Luani Flores>** · [LinkedIn](https://www.linkedin.com/in/luaniflores/)
+[LinkedIn](https://www.linkedin.com/in/luaniflores/)
